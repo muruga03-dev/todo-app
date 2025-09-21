@@ -1,0 +1,323 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.app {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 480px;
+  backdrop-filter: blur(8px);
+  transition: 0.3s;
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+.toggle-theme {
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.toggle-theme:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+/* ===== Input Section ===== */
+.input-section {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.input-section input[type="text"] {
+  flex: 2; /* text input gets more space */
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 1rem;
+}
+
+.input-section input[type="datetime-local"] {
+  flex: 1; /* date input smaller */
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.input-section button {
+  padding: 12px 18px;
+  border: none;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.input-section button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+
+
+/* ===== Search Section ===== */
+.search-section {
+  margin-bottom: 20px;
+}
+.search-section input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+.search-section input:focus {
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.5);
+}
+
+/* ===== Filters ===== */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.filters button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 12px;
+  background: #eee;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.filters button.active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+.filters button:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+/* ===== Todo Items ===== */
+.todo-item {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255,255,255,0.95);
+  padding: 15px 12px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.todo-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task span {
+  cursor: pointer;
+  flex: 1;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+.actions button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: 0.3s;
+}
+.actions button:first-child {
+  background: #ffc107;
+  color: white;
+}
+.actions button:first-child:hover {
+  background: #e0a800;
+}
+.actions button:last-child {
+  background: #e74c3c;
+  color: white;
+}
+.actions button:last-child:hover {
+  background: #c0392b;
+}
+
+/* ===== Due Dates ===== */
+.due-date {
+  font-size: 0.85rem;
+  color: #ff4444;
+  margin-left: 5px;
+}
+
+.due-edit {
+  margin-top: 8px;
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.due-edit input,
+.due-edit select {
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ===== Footer ===== */
+.footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #444;
+  font-size: 14px;
+}
+.footer p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.footer .clear-btn {
+  padding: 10px 18px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.footer .clear-btn:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
+
+/* ===== Dark Mode ===== */
+.app.dark {
+  background: rgba(30, 30, 30, 0.95);
+  color: #f5f5f5;
+}
+.app.dark h1 {
+  color: #f5f5f5;
+}
+.app.dark .input-section input,
+.app.dark .search-section input,
+.app.dark .due-edit input,
+.app.dark .due-edit select {
+  background: #333;
+  color: #f5f5f5;
+  border: 1px solid #555;
+}
+.app.dark .input-section button {
+  background: #444;
+}
+.app.dark .filters button {
+  background: #333;
+  color: #ddd;
+}
+.app.dark .filters button.active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+.app.dark .todo-item {
+  background: rgba(50,50,50,0.95);
+}
+.app.dark .todo-item:hover {
+  background: rgba(70,70,70,0.95);
+}
+.app.dark .task.completed span {
+  color: #aaa;
+}
+.app.dark .actions button:first-child {
+  background: #d4a017;
+}
+.app.dark .actions button:last-child {
+  background: #c0392b;
+}
+.app.dark .footer {
+  color: #ccc;
+}
+.app.dark .footer .clear-btn {
+  background: #c0392b;
+}
+
+/* ===== Priority Labels ===== */
+.priority {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: white;
+  margin-left: 6px;
+  transition: 0.3s;
+}
+.priority.high { background: #e74c3c; }
+.priority.medium { background: #f39c12; }
+.priority.low { background: #2ecc71; }
+.app.dark .priority.high { background: #c0392b; }
+.app.dark .priority.medium { background: #d68910; }
+.app.dark .priority.low { background: #27ae60; }
+
+/* ===== Responsive Styles ===== */
+@media (max-width: 480px) {
+  .app { padding: 20px; max-width: 95%; }
+  h1 { font-size: 1.8rem; }
+  .input-section, .search-section { flex-direction: column; gap: 10px; }
+  .input-section input, .search-section input { font-size: 0.95rem; padding: 10px; }
+  .input-section button, .footer .clear-btn, .filters button { width: 100%; font-size: 1rem; padding: 10px; }
+  .filters { flex-direction: column; gap: 8px; }
+  .todo-item { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .actions { width: 100%; justify-content: space-between; }
+  .actions button { flex: 1; padding: 10px; font-size: 0.9rem; }
+}
